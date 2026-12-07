@@ -284,3 +284,5 @@ label.opt.off{opacity:.45}
 @media(prefers-reduced-motion:reduce){
   *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
 }
+footer a{color:#fff;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+footer a:hover{color:var(--amar)}
