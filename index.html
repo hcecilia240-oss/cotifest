@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cotifest · Cotillón y globos con helio en Canning</title>
+<meta name="description" content="Venta y alquiler de artículos para fiestas en Canning. Armá tu pedido online y retirá en el local o pedí tu envío.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat+Brush&family=DM+Sans:wght@400;500;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<canvas id="confetti" aria-hidden="true"></canvas>
+<header class="top">
+<a class="brand" href="#inicio" aria-label="Cotifest, inicio"><img class="brand-globos" src="lg.jpg" alt="" style="height:46px;width:auto;max-width:none;flex:none"></a>
+  <nav aria-label="Principal">
+    <a href="#temporada">Temporada</a>
+    <a href="#tienda">Catálogo</a>
+    <a href="#alquiler">Alquiler</a>
+    <a href="#como-comprar">Cómo comprar</a>
+    <a href="#local">El local</a>
+  </nav>
+  <button class="cart-btn" id="openCart" type="button">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"/></svg>
+    Mi pedido <b id="cartCount">0</b>
+  </button>
+</header>
+
+<main id="inicio">
+  <section class="hero">
+    <canvas id="streamers" aria-hidden="true"></canvas>
+    <div class="hero-in">
+      <span class="pill">Navidad, Año Nuevo y egresados</span>
+      <h1>Encontrá todo para tus <span class="script">fiestas</span></h1>
+      <p>Venta y alquiler de artículos para fiestas en Canning. Armá tu pedido acá y lo cerramos por WhatsApp.</p>
+      <div class="actions">
+        <a class="btn yellow" href="#tienda">Ver productos</a>
+        <a class="btn ghost" id="waHero" target="_blank" rel="noopener">Escribinos por WhatsApp</a>
+      </div>
+    </div>
+  </section>
+  <div class="ticker" aria-hidden="true"><div class="ticker-in" id="ticker"></div></div>
+
+  <section id="temporada" class="wrap">
+    <div class="head"><h2>Lo que más se pide ahora</h2><p>Elegí tu temporada y mirá todo junto.</p></div>
+    <div class="seasons" id="seasons"></div>
+  </section>
+
+  <section id="tienda" class="wrap">
+    <h2>Catálogo</h2>
+    <div class="toolbar">
+      <input id="search" type="search" placeholder="Buscar productos" aria-label="Buscar productos">
+      <div class="chips" id="chips" role="group" aria-label="Categorías"></div>
+    </div>
+    <div class="grid" id="grid"></div>
+    <p class="empty" id="empty" hidden>No encontramos productos con esa búsqueda. Probá con otra palabra o elegí otra categoría.</p>
+  </section>
+
+  <section id="alquiler" class="wrap rent">
+    <div>
+      <h2>Alquiler para tu evento</h2>
+      <p>Además de vender, alquilamos artículos para que tu fiesta salga completa. Cada alquiler se reserva por fecha, así que lo coordinamos por WhatsApp.</p>
+      <a class="btn" id="rentLink" target="_blank" rel="noopener">Consultar disponibilidad</a>
+    </div>
+    <ul class="rent-list">
+      <li><b>Vajilla y mantelería</b><span>Platos, copas, cubiertos y manteles para tus invitados.</span></li>
+      <li><b>Decoración de eventos</b><span>Ambientación para que el salón quede como lo imaginaste.</span></li>
+    </ul>
+  </section>
+
+  <section id="como-comprar" class="wrap info">
+    <div class="head rv"><h2>Cómo comprar</h2><p>Tocá cada paso y mirá cómo funciona.</p></div>
+    <div class="stepper rv" id="stepper">
+      <div class="stepbtns" role="tablist" aria-label="Pasos para comprar">
+        <button type="button" role="tab" class="stepbtn active" data-s="0" id="tab0" aria-selected="true" aria-controls="stepPanel"><span class="num">1</span><span><b>Elegí tus productos</b><small>Sumalos con el color que quieras.</small></span><i class="bar"></i></button>
+        <button type="button" role="tab" class="stepbtn" data-s="1" id="tab1" aria-selected="false" aria-controls="stepPanel"><span class="num">2</span><span><b>Definí entrega y pago</b><small>Retiro o envío; online o con seña.</small></span><i class="bar"></i></button>
+        <button type="button" role="tab" class="stepbtn" data-s="2" id="tab2" aria-selected="false" aria-controls="stepPanel"><span class="num">3</span><span><b>Cerramos por WhatsApp</b><small>Te llega el pedido armado.</small></span><i class="bar"></i></button>
+      </div>
+      <div class="panel" id="stepPanel" role="tabpanel" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section id="local" class="wrap local">
+    <div class="local-info rv">
+      <h2>El local</h2>
+      <div class="openbadge" id="openBadge" hidden></div>
+      <p class="addr" id="addr"></p>
+      <ul class="hours" id="hoursLocal"></ul>
+      <div class="local-actions">
+        <a class="btn" id="waLink" target="_blank" rel="noopener">Escribinos por WhatsApp</a>
+        <a class="btn ghost-d" id="dirLink" target="_blank" rel="noopener">Cómo llegar</a>
+        <button class="btn ghost-d" id="copyAddr" type="button">Copiar dirección</button>
+      </div>
+    </div>
+    <div class="mapframe rv" id="mapFrame">
+      <iframe title="Mapa de Cotifest" loading="lazy" id="map"></iframe>
+      <button type="button" class="mapcover" id="mapCover" aria-label="Activar el mapa para moverlo">
+        <span class="pin" aria-hidden="true"><i></i></span>
+        <b>Estamos acá</b>
+        <small>Tocá para mover el mapa</small>
+      </button>
+      <span class="float f1" aria-hidden="true"></span><span class="float f2" aria-hidden="true"></span><span class="float f3" aria-hidden="true"></span>
+    </div>
+  </section>
+</main>
+
+<footer><p>© <span id="year"></span> Cotifest · Venta y alquiler de artículos para fiestas</p></footer>
+
+<div class="overlay" id="overlay" hidden></div>
+<aside class="cart" id="cart" aria-label="Mi pedido" aria-hidden="true">
+  <div class="cart-head"><h2>Tu pedido</h2><button id="closeCart" type="button" aria-label="Cerrar pedido">×</button></div>
+  <div id="cartItems" class="cart-items"></div>
+  <form id="orderForm" class="order" novalidate>
+    <label>Nombre<input id="name" required autocomplete="name"></label>
+    <fieldset><legend>Entrega</legend>
+      <label class="opt"><input type="radio" name="entrega" value="retiro" checked> Retiro en el local</label>
+      <label class="opt"><input type="radio" name="entrega" value="envio"> Envío a domicilio</label>
+    </fieldset>
+    <div id="envioBox" hidden>
+      <label>Zona<select id="zona"></select></label>
+      <label>Dirección<input id="direccion" autocomplete="street-address"></label>
+    </div>
+    <fieldset><legend>Pago</legend>
+      <label class="opt"><input type="radio" name="pago" value="mp" checked> Online con Mercado Pago</label>
+      <label class="opt" id="optEfectivo"><input type="radio" name="pago" value="efectivo"> Efectivo: seña y retiro en el local</label>
+    </fieldset>
+    <dl class="totals" id="totals"></dl>
+    <p class="error" id="msg" role="alert"></p>
+    <button class="btn full" type="submit">Enviar pedido por WhatsApp</button>
+  </form>
+</aside>
+
+<script src="config.js"></script>
+<script src="products.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
