@@ -177,7 +177,7 @@ const PRODUCTOS = [
     img: "img/anteojos",
     desc: "Anteojos navideños árbolito Y santa" },
   { id: 50, nombre: "Globo de papa noel", cat: ["Navidad"], precio: 7000, stock: 25, emoji: "🥂", bg: "#e3e8f7",
-    img: "img/globopapa",
+    img: "img/Globopapa",
     desc: "Mide 1.10mts" },
   { id: 51, nombre: "Papel de regalo", cat: ["Año Nuevo", "Navidad"], precio: 1500, stock: 25, emoji: "🥂", bg: "#e3e8f7",
     img: "img/papelregalo",
