@@ -205,7 +205,7 @@ const PRODUCTOS = [
   { id: 56, nombre: "Body disfraz para bebé", cat: ["Navidad"], precio: 5000, stock: 25, emoji: "🥂", bg: "#e3e8f7",
     img: "img/bodybebe",
     desc: "OFERTA Body Disfraz Bebe Papa Noel Duende Navideño Gorro Navidad." },
-  { id: 57, nombre: "Cortina luces led", cat: ["Año Nuevo", "Navidad"], precio: 5000, stock: 25, emoji: "🥂", bg: "#e3e8f7",
+  { id: 57, nombre: "Cortina luces led", cat: ["Año Nuevo", "Navidad"], precio: 33000, stock: 25, emoji: "🥂", bg: "#e3e8f7",
     img: "img/cortinaluzled",
     desc: "Cortina de 300 luces frías 3x3mts." },
   { id: 60, nombre: "Bolas navideñas doradas", cat: ["Navidad"], precio: 9900, stock: 25, emoji: "🥂", bg: "#e3e8f7",
