@@ -9,6 +9,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Caveat+Brush&family=DM+Sans:wght@400;500;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="ofertas.css">
 </head>
 <body>
 <canvas id="confetti" aria-hidden="true"></canvas>
@@ -17,6 +18,7 @@
   <nav aria-label="Principal">
     <a href="#temporada">Temporada</a>
     <a href="#tienda">Catálogo</a>
+    <a href="#ofertas" id="navOfertas" hidden>Ofertas</a>
     <a href="#alquiler">Alquiler</a>
     <a href="#como-comprar">Cómo comprar</a>
     <a href="#local">El local</a>
@@ -56,6 +58,11 @@
     <div class="grid" id="grid"></div>
     <p class="empty" id="empty" hidden>No encontramos productos con esa búsqueda. Probá con otra palabra o elegí otra categoría.</p>
   </section>
+
+  <section id="ofertas" class="wrap" hidden>
+  <div class="head"><h2>Ofertas</h2><p>Precios especiales por tiempo limitado.</p></div>
+  <div class="grid" id="ofertasGrid"></div>
+</section>
 
   <section id="alquiler" class="wrap rent">
     <div>
@@ -133,5 +140,6 @@
 <script src="config.js"></script>
 <script src="products.js"></script>
 <script src="app.js"></script>
+<script src="ofertas.js"></script>
 </body>
 </html>
