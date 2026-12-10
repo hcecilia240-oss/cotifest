@@ -4,6 +4,7 @@ const CONFIG = {
   instagram: "cotifest_24",
   whatsapp: "5491153220355",
   direccion: "Álvarez de Toledo 4742, Canning, Buenos Aires B1807BYP",
+    referencia: "Cerca de Las Toscas Shopping y Paseo Plaza Canning",
   horarios: [
     ["Lunes a viernes", "9 a 13 hs y 16 a 20 hs"],
     ["Sábados", "10 a 19 hs (de corrido)"],

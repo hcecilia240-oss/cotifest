@@ -21,7 +21,7 @@ const optLabel = p => p.etiqueta || "Color";
 const inCart = id => cart.filter(l => l.id === id).reduce((s, l) => s + l.qty, 0);
 
 /* ---------- Datos fijos del negocio ---------- */
-$("#addr").textContent = CONFIG.direccion;
+$("#addr").innerHTML = CONFIG.direccion + (CONFIG.referencia ? `<small class="ref">📍 ${CONFIG.referencia}</small>` : "");
 $("#waLink").href = `https://wa.me/${CONFIG.whatsapp}`;
 $("#map").src = "https://www.google.com/maps?q=" + encodeURIComponent(CONFIG.direccion) + "&output=embed";
 $("#year").textContent = new Date().getFullYear();

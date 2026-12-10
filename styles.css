@@ -286,3 +286,4 @@ label.opt.off{opacity:.45}
 }
 footer a{color:#fff;font-weight:700;text-decoration:underline;text-underline-offset:3px}
 footer a:hover{color:var(--amar)}
+.addr .ref{display:block;margin-top:.25rem;font-weight:600;color:var(--turq-d)}
