@@ -19,6 +19,22 @@ const PRODUCTOS = [
     desc: "Cinta tipo banda para la foto del egreso, con la frase Me recibí. Elegí el color que combine con tu outfit.",
     colores: ["Negro y plata", "Negro y dorado", "Rosa", "Amarillo"],
     imgs: { "Negro y plata": "img/merecibi", "Negro y dorado": "img/merecibiconbrillo", "Rosa": "img/merecibiconbrilloo", "Amarillo": "img/merecibiconbrillooo" } },
+     {
+  id: 103,
+  nombre: "Set Vincha + banda Congratulations",
+  cat: ["Egresados", "Cotillón"],
+  precio: 7000,
+  stock: 100,
+  emoji: "🎓",
+  bg: "#f1f0ed",
+  img: "img/setvincha",
+  imagenes: [
+    "img/setvinchadorado",
+    "img/setvincha",
+    "img/setvvinchaplateado"],
+  cat: ["Egresados", "Cotillón"],
+  desc: "Set Vincha + banda Congratulations."
+},
   { id: 2, nombre: "Birrete de egresado", cat: "Egresados", precio: 1800, stock: 40, top: true, emoji: "🎓", bg: "#e3e8f7",
     img: "img/birrete",
     desc: "Birrete negro con borla roja, talle único. El clásico para la foto de graduación." },
