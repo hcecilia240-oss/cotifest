@@ -98,7 +98,7 @@ const PRODUCTOS = [
   { id: 38, nombre: "Banderin Feliz Año Nuevo dorado", cat: ["Año Nuevo"], precio: 3600, stock: 25, emoji: "🥂", bg: "#e3e8f7",
     img: "img/banderin2027",
     desc: "Xunidad" },
-  { id: 49, nombre: "Globos con helio", cat: ["Año Nuevo", "Navidad"], precio: 5000, stock: 25, emoji: "🥂", bg: "#e3e8f7",
+  { id: 49, nombre: "Globos con helio", cat: ["Año Nuevo", "Navidad"], precio: 5500, stock: 25, emoji: "🥂", bg: "#e3e8f7",
     img: "img/globosconhelio",
     desc: "Ideales para tus festejos" },
   { id: 72, nombre: "Set 2027 en dorado y plateado", cat: ["Año Nuevo"], precio: 4000, stock: 25, emoji: "🥂", bg: "#e3e8f7",
