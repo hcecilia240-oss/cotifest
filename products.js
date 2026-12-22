@@ -283,7 +283,7 @@ const PRODUCTOS = [
     desc: "Globo aerostático de papel en colores surtidos. Uso al aire libre y con supervisión de un adulto. Decinos qué colores querés al confirmar el pedido." },
   { id: 110, nombre: "Bengala 25 tiros", cat: ["Año Nuevo", "Cotillón"], precio: 4000, stock: 20, emoji: "🎇", bg: "#2a2230",
     img: "img/bengala25tiros",
-    desc: "Bengala de 25 tiros. Uso al aire libre y con supervisión de un adulto. Leé las instrucciones del envase antes de usarla." },
+    desc: "Bengala de 25 tiros. Ideal para estas fiestas. Uso al aire libre y con supervisión de un adulto. Leé las instrucciones del envase antes de usarla." },
   { id: 69, nombre: "Estallos Cienfuegos", cat: ["Año Nuevo", "Navidad"], precio: 3000, stock: 25, emoji: "🥂", bg: "#e3e8f7",
     img: "img/esta",
     desc: "Para el momento del festejo" },
